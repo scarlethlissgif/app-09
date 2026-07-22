@@ -1,0 +1,24 @@
+{
+    "_redirectEventId": undefined,
+    "apiKey": "AIzaSyD8ob8P7kmdhQTucu6CHGG7OdPb4-m7OQw",
+    "appName": "[DEFAULT]",
+    "createdAt": "1784638264250",
+    "displayName": undefined,
+    "email": "lisbeth.agreda@gmail.com",
+    "emailVerified": false,
+    "isAnonymous": false,
+    "lastLoginAt": "1784638577485",
+    "phoneNumber": undefined,
+    "photoURL": undefined,
+    "providerData": [
+        [Object
+        ]
+    ],
+    "stsTokenManager": {
+        "accessToken": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImIyNDg2Mzc0OTVjYjM4N2U0OWViNmRlMThkZjk5N2VlOGU1YWUyOTciLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vYXBwLTA2LTY4NGU2IiwiYXVkIjoiYXBwLTA2LTY4NGU2IiwiYXV0aF90aW1lIjoxNzg0NjM4NTc3LCJ1c2VyX2lkIjoiRlBRWVZVMUxYNlFBZGlCNmlvd3RkZkNtOW0xMiIsInN1YiI6IkZQUVlWVTFMWDZRQWRpQjZpb3d0ZGZDbTltMTIiLCJpYXQiOjE3ODQ2Mzg1NzcsImV4cCI6MTc4NDY0MjE3NywiZW1haWwiOiJsaXNiZXRoLmFncmVkYUBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsImZpcmViYXNlIjp7ImlkZW50aXRpZXMiOnsiZW1haWwiOlsibGlzYmV0aC5hZ3JlZGFAZ21haWwuY29tIl19LCJzaWduX2luX3Byb3ZpZGVyIjoicGFzc3dvcmQifX0.NmPwnZYa6EdBxu2cL8qwN3Cjxs2CcFAfSe9y5xyZnSzdu1Vfmk6TAAqqQYrAgypHpISIFEaQTa73Ec1sREIecFGHYJl13cEgy5R9kfCHp-wL9vDJNFc1mzWXtxrh30QlbsR1SXnIWPbfdwIJzwxtsx3xZIdIwfeiRUdzdFDLuzxxsRCI4Ls7yiruWGbse2fkjzymUzxPLxAsK7ZcdIeGPYHq9bSbnEcg6SFi9x1VyEMbyUxEs6DsxcuKQBLLxLDkqqKa3PO_0XpPpYhubya8c-VmStNKiwSm2oB4mzx6wc0yGdpinfXKjclgHKFEPItlUuB5KwZizJb3nCC4fTSyjg",
+        "expirationTime": 1784642177356,
+        "refreshToken": "AMf-vBwtYJyphnqEsUj1crM2F0MzNIbxTIKeh8BXcDZ-yn6Ljeu026Vj2dudIUibWR8cTeHjOT2E65N6QmuubwWkqTwaFYMlAN4ygJrRAtJyuNef5DLOeDpRzWcIYD1R5qQ1sELn4o4N9Mrwo88mfXlgh752GeJD-tiCxsWSO4jBLGaBivPj4JrF38E0LpVWGUn7-lisXe5-E4D16kF43_3GV9dFlcjDug"
+    },
+    "tenantId": undefined,
+    "uid": "FPQYVU1LX6QAdiB6iowtdfCm9m12"
+}
