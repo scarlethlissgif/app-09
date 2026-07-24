@@ -6,6 +6,7 @@ import LeerScreen from '../screens/LeerScreen';
 import PerfilScreen from '../screens/PerfilScreen';
 import { NavigationContainer } from '@react-navigation/native';
 import GuardarScreens from '../screens/GuardarScreens';
+import ValorScreen from '../screens/ValorScreen';
 
 const Stack = createStackNavigator();
 const Drawer = createDrawerNavigator();
@@ -28,6 +29,7 @@ function MyDrawer() {
             <Drawer.Screen name="Guardar" component={GuardarScreens} />
             <Drawer.Screen name="Leer" component={LeerScreen} />
             <Drawer.Screen name="Perfil" component={PerfilScreen} />
+            <Drawer.Screen name="Valor" component={ValorScreen} />
         </Drawer.Navigator>
     );
 }
